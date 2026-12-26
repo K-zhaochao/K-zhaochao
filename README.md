@@ -12,7 +12,7 @@
 
 ## 查校历，顺便看看猫
 
-<a href="https://ujn.matehub.top/pets/"><img align="right" width="108" alt="济南大学校园通里的 cooler，戴红围巾的「图书馆学长」" src="https://raw.githubusercontent.com/K-zhaochao/ujn-guide/9123c34885fb1970a00dfce6a85e6ce9c9415e3e/docs/assets/images/%E5%AE%A0%E7%89%A9%E6%94%B6%E9%9B%86%E5%BD%95/%E7%8C%AB%E7%8C%AB%E5%9B%BE%E9%9B%86/thumbs/cooler%EF%BC%88%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E9%95%BF%EF%BC%896.webp"></a>
+<a href="https://ujn.matehub.top/pets/"><img align="right" width="108" alt="济南大学校园通里的 cooler，戴红围巾的「图书馆学长」" src="https://ujn.matehub.top/assets/images/%E5%AE%A0%E7%89%A9%E6%94%B6%E9%9B%86%E5%BD%95/%E7%8C%AB%E7%8C%AB%E5%9B%BE%E9%9B%86/thumbs/cooler%EF%BC%88%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E9%95%BF%EF%BC%896.webp"></a>
 
 我和同学一起维护 [**济南大学校园通**](https://ujn.matehub.top/)。除了查校历、找教学楼、算综测，你还可以打开[校园猫图鉴](https://ujn.matehub.top/pets/)，搜「图书馆学长」，认识一下戴红围巾的 cooler。
 
@@ -33,6 +33,6 @@
 欢迎和我聊 Java 后端实习或开源合作，邮箱是 [Draven323@matehub.top](mailto:Draven323@matehub.top)。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake.svg" alt="贪吃蛇沿着 K-zhaochao 的 GitHub 贡献记录前进">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/K-zhaochao/K-zhaochao@output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/K-zhaochao/K-zhaochao@output/github-contribution-grid-snake.svg" alt="贪吃蛇沿着 K-zhaochao 的 GitHub 贡献记录前进">
 </picture>
