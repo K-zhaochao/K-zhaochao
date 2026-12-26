@@ -1,103 +1,38 @@
-<div align="center">
-
-<!-- 页眉：动态渐变 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=K-zhaochao&fontAlign=50&fontAlignY=35&fontColor=ffffff&desc=Code%20is%20the%20New%20World&descAlign=50&descAlignY=55&animation=fadeIn" width="100%" />
-
-<!-- 动态打字机效果 -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi,+I'm+K-zhaochao;Java+Backend+Developer+in+the+making;Building+things+one+commit+at+a+time" alt="Typing SVG" />
-
-<!-- 联系方式与状态标签 -->
-<div align="center">
-  <a href="mailto:Draven323@qq.com">
-    <img src="https://img.shields.io/badge/Email-draven323%40matehub.top-B026FF?style=for-the-badge&logo=maildotru&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Java_Backend-4a0072?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=K-zhaochao&label=PROFILE+VIEWS&color=6a1b9a&style=for-the-badge" />
-</div>
+<h1 align="center">你好，我是 K-zhaochao 👋</h1>
 
 <p align="center">
-  我是 <b>K-zhaochao</b>，一名计算机系的在校本科生。<br/>
-  正专注于 <b>Java 后端开发</b>，致力于在充满变数的代码世界里通过“创造”构建秩序。<br/>
+  计算机科学与技术本科在读，主攻 <strong>Java 后端</strong>，也用 Python 和 TypeScript 做工具。
 </p>
-
-<!-- 角色档案 -->
-<details open>
-  <summary><b>📂 查看开发者档案</b></summary>
-  <br/>
-  <table align="center">
-    <tr>
-      <td align="center"><b>代号</b></td>
-      <td align="center">K-zhaochao</td>
-      <td align="center"><b>职业</b></td>
-      <td align="center">学生 / 开发者</td>
-    </tr>
-    <tr>
-      <td align="center"><b>主属性</b></td>
-      <td align="center">全栈 / 创造欲望 / 迭代进化</td>
-      <td align="center"><b>当前任务</b></td>
-      <td align="center">寻找 Java 实习机会 / 学习微服务 / 巩固基础</td>
-    </tr>
-    <tr>
-      <td align="center"><b>目标</b></td>
-      <td align="center">掌握高并发处理 / 冲击优秀公司</td>
-      <td align="center"><b>座右铭</b></td>
-      <td align="center">Break things to learn how to fix them.</td>
-    </tr>
-  </table>
-</details>
-
-<hr/>
-
-<h3 align="center">⚡ 技术栈协议 (Tech Stack Protocol) ⚡</h3>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,docker,linux,git,github,idea,maven,javascript,vue&perline=6&theme=dark" />
-  </a>
+  <a href="https://matehub.top/">Draven's Blog</a> ·
+  <a href="https://github.com/K-zhaochao/Draven-Blogs/tree/main/Draven_Note">学习笔记</a> ·
+  <a href="https://github.com/K-zhaochao?tab=repositories">全部仓库</a>
 </p>
 
-<table align="center">
-  <tr>
-    <th align="center">领域</th>
-    <th align="center">技术栈</th>
-    <th align="center">掌握程度</th>
-  </tr>
-  <tr>
-    <td align="center"><b>后端</b></td>
-    <td align="center">Java / SpringBoot / SpringMVC / MyBatis</td>
-    <td align="center">核心开发语言，熟悉常用框架与设计模式</td>
-  </tr>
-  <tr>
-    <td align="center"><b>数据库</b></td>
-    <td align="center">MySQL / Redis</td>
-    <td align="center">了解索引优化、缓存应用与持久化机制</td>
-  </tr>
-  <tr>
-    <td align="center"><b>基础设施</b></td>
-    <td align="center">Linux / Docker / Git</td>
-    <td align="center">熟悉环境部署、版本控制与容器化操作</td>
-  </tr>
-</table>
+## 查校历，顺便看看猫
 
-<hr/>
+<a href="https://ujn.matehub.top/pets/"><img align="right" width="108" alt="济南大学校园通里的 cooler，戴红围巾的「图书馆学长」" src="https://raw.githubusercontent.com/K-zhaochao/ujn-guide/9123c34885fb1970a00dfce6a85e6ce9c9415e3e/docs/assets/images/%E5%AE%A0%E7%89%A9%E6%94%B6%E9%9B%86%E5%BD%95/%E7%8C%AB%E7%8C%AB%E5%9B%BE%E9%9B%86/thumbs/cooler%EF%BC%88%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E9%95%BF%EF%BC%896.webp"></a>
 
-<!-- 贡献贪吃蛇 -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+我和同学一起维护 [**济南大学校园通**](https://ujn.matehub.top/)。除了查校历、找教学楼、算综测，你还可以打开[校园猫图鉴](https://ujn.matehub.top/pets/)，搜「图书馆学长」，认识一下戴红围巾的 cooler。
 
-<div style="margin-top: 20px;">
-    <p align="center">
-        <samp>root@K-zhaochao:~$ rm -rf fear_and_hesitation</samp><br/>
-        <samp>root@K-zhaochao:~$ ./start_brilliant_future.sh</samp>
-    </p>
-</div>
+照片多了，怎么让图鉴加载得快一点？我在[投稿指南](https://ujn.matehub.top/contribute/)里推荐了自己做的 [**WebPForge**](https://webp.royi.net/#playground)。单张照片直接在浏览器里转成 WebP，无需上传。[桌面版](https://github.com/K-zhaochao/WebPForge/releases/latest)能批量处理整个文件夹，默认只保存比原图小的结果。
 
-<!-- 页脚：动态渐变 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient" width="100%" />
+[校园通源码](https://github.com/K-zhaochao/ujn-guide) · [WebPForge 源码](https://github.com/K-zhaochao/WebPForge)
 
-</div>
+## 从一个问题读代码
+
+| 项目 | 实现细节 |
+| --- | --- |
+| **[图书销售管理系统](https://github.com/K-zhaochao/BookSalesManagementSystem)**<br><sub>Spring Boot · MySQL · Redis</sub> | [取消订单后，库存怎么还回去？](https://github.com/K-zhaochao/BookSalesManagementSystem/blob/86c96d7743ec4d482af197ea51389a44f6b4fe7e/backend/src/main/java/com/example/bsm/service/impl/OrderServiceImpl.java#L316-L371)<br>逐项读取订单明细，先恢复 MySQL 库存，再更新 Redis 计数。 |
+| **[NoteTrailDesk](https://github.com/K-zhaochao/NoteTrailDesk)**<br><sub>Python · SQLite</sub> | [销量从「999」变成「1000+」，多卖了几件？](https://github.com/K-zhaochao/NoteTrailDesk/blob/b6325a7177a7a183de7df824a6bd0d8741ece906/notetraildesk/goods_data.py#L76-L124)<br>「1000+」只给出了下限。工具保留原文，跳过这次差值计算。 |
+| **[智题坊](https://github.com/K-zhaochao/AnswerSystem)**<br><sub>FastAPI · Vue 3</sub> | [怎么从多个题库抽出一张卷子？](https://github.com/K-zhaochao/AnswerSystem/blob/65c1a8e4e35505026d71c994d9b92d669d49f264/services/paper_service.py#L110-L203)<br>先按章节、标签和难度筛题，再按题型随机抽取并设置分值。 |
+| **[数据结构可视化](https://github.com/K-zhaochao/DataStructure)**<br><sub>React · TypeScript</sub> | [Dijkstra 算法为什么选这个点？](https://github.com/K-zhaochao/DataStructure/blob/5676eb89d492eda3eacd9fb6d32172ddd588e841/src/algorithms/graph/index.ts#L406-L504)<br>每轮选出距离起点最近的未访问顶点，记录快照供逐步回放。 |
+| **[FullStack Coach](https://github.com/K-zhaochao/fullstack-coach)**<br><sub>VS Code · PowerShell</sub> | [怎么让 AI 自己写测试，改业务代码前先征得同意？](https://github.com/K-zhaochao/fullstack-coach/blob/d7987ebcde4186a5cc504bbd9a828897d931875e/src/hooks/scripts/coach-pre-tool.ps1#L34-L59)<br>用 PowerShell 钩子检查当前阶段和文件路径，决定是否需要确认。 |
+
+欢迎和我聊 Java 后端实习或开源合作，邮箱是 [Draven323@matehub.top](mailto:Draven323@matehub.top)。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/K-zhaochao/K-zhaochao/output/github-contribution-grid-snake.svg" alt="贪吃蛇沿着 K-zhaochao 的 GitHub 贡献记录前进">
+</picture>
