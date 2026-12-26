@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title">
+<title id="title">济南大学校园通 · 公开项目 · 看地图、查校历，顺便认认猫</title>
+<defs>
+<linearGradient id="sky" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#080d21"/>
+  <stop offset="33.3%" stop-color="#101632"/>
+  <stop offset="66.7%" stop-color="#121630"/>
+  <stop offset="100%" stop-color="#553039"/>
+</linearGradient>
+<radialGradient id="bg">
+  <stop offset="0%" stop-color="#edac38" stop-opacity=".49"/>
+  <stop offset="50%" stop-color="#ad562a" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#553039" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="lumen">
+  <stop offset="0%" stop-color="#ffeca4" stop-opacity=".86"/>
+  <stop offset="50%" stop-color="#edac38" stop-opacity=".48"/>
+  <stop offset="100%" stop-color="#edac38" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="star">
+  <stop offset="0%" stop-color="#effdff"/>
+  <stop offset="50%" stop-color="#ffeca4" stop-opacity=".44"/>
+  <stop offset="100%" stop-color="#edac38" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="body" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity=".93"/>
+  <stop offset="9%" stop-color="#ffeca4" stop-opacity=".97"/>
+  <stop offset="43%" stop-color="#edac38" stop-opacity=".82"/>
+  <stop offset="80%" stop-color="#ad562a" stop-opacity=".98"/>
+  <stop offset="100%" stop-color="#ffeca4" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="deep" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ad562a"/>
+  <stop offset="50%" stop-color="#553039"/>
+  <stop offset="100%" stop-color="#0e1028"/>
+</linearGradient>
+<linearGradient id="depth">
+  <stop offset="0%" stop-color="#ad562a"/>
+  <stop offset="33.3%" stop-color="#553039"/>
+  <stop offset="66.7%" stop-color="#ad562a"/>
+  <stop offset="100%" stop-color="#edac38"/>
+</linearGradient>
+<linearGradient id="edge" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="25%" stop-color="#ffeca4"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity=".48"/>
+  <stop offset="75%" stop-color="#edac38"/>
+  <stop offset="100%" stop-color="#ffeca4"/>
+</linearGradient>
+<linearGradient id="pearl" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="50%" stop-color="#eff6ff"/>
+  <stop offset="100%" stop-color="#ffeca4"/>
+</linearGradient>
+<linearGradient id="glass" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffeca4" stop-opacity=".81"/>
+  <stop offset="33.3%" stop-color="#edac38" stop-opacity=".52"/>
+  <stop offset="66.7%" stop-color="#553039" stop-opacity=".76"/>
+  <stop offset="100%" stop-color="#553039" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="beam" x2="0%" y2="100%">
+  <stop offset="0%" stop-color="#ffeca4" stop-opacity="0"/>
+  <stop offset="33.3%" stop-color="#ffeca4" stop-opacity=".16"/>
+  <stop offset="66.7%" stop-color="#edac38" stop-opacity=".08"/>
+  <stop offset="100%" stop-color="#ffeca4" stop-opacity=".32"/>
+</linearGradient>
+<linearGradient id="border" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffeca4" stop-opacity=".72"/>
+  <stop offset="33.3%" stop-color="#edac38" stop-opacity=".30"/>
+  <stop offset="66.7%" stop-color="#475477" stop-opacity=".52"/>
+  <stop offset="100%" stop-color="#ffeca4" stop-opacity=".63"/>
+</linearGradient>
+<linearGradient id="stripe">
+  <stop offset="0%" stop-color="#ffeca4" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#ffeca4"/>
+  <stop offset="100%" stop-color="#ffeca4" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="frame"><rect x="6" y="7" width="788" height="282" rx="28"/></clipPath></defs>
+<style>@keyframes hover{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}
+@keyframes flare{0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes sweep{to{stroke-dashoffset:-480}}
+@keyframes dot{0%,65%,100%{opacity:.45;transform:translateY(0)}28%{opacity:1;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){
+.hover{animation:hover 5.5s ease-in-out infinite;animation-delay:-4.35s}
+.flare{animation:flare 3.6s ease-in-out infinite;animation-delay:-2.5s}
+.sweep{animation:sweep 9s linear infinite}
+.dot{animation:dot 2.6s ease-in-out infinite}
+}</style>
+<g clip-path="url(#frame)">
+<rect x="6" y="7" width="788" height="282" fill="url(#sky)" rx="28"/><ellipse cx="629" cy="104" rx="314" ry="258" fill="url(#bg)" opacity="1"/><ellipse cx="615" cy="142" rx="145" ry="138" fill="url(#lumen)" opacity="0.55"/><path fill="none" d="M600.5 35.5h.4M645.6 267.3h.4M497.1 121h.4M770.4 38.9h.4M446.9 27.4h.4M697.7 213.2h.4M749.5 42.1h.4M694.8 139.5h.4M473.7 59.9h.4M501.4 215.2h.4M522.8 33.1h.4M642.7 254.8h.4M586.8 256.5h.4M626.1 160.2h.4M385.8 23.1h.4M503.6 110.5h.4M666 273.6h.4M688.5 260.8h.4M766.8 272.6h.4M449.1 272.2h.4M551.9 7.4h.4M626.4 147.4h.4M757 131.2h.4" stroke="#f5fbff" stroke-width="1.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M478.7 250.4h.4M537.1 203h.4M572.2 54.9h.4M617.2 25.6h.4M695.3 57.6h.4M749.1 14.3h.4M393.7 21.7h.4M516.1 204.4h.4M696.2 271.6h.4M614.8 201.7h.4M676.8 147.1h.4M567.3 247.4h.4M780.4 217.7h.4M556.1 185.4h.4M569.8 127.3h.4M686.1 196.2h.4M509.3 41.6h.4M749.3 160.6h.4M613 239.1h.4M477.9 25.9h.4M724.5 215.7h.4M744.3 116.5h.4M515.1 219.8h.4" stroke="#ffeca4" stroke-width="2.2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M624.6 48.5h.4M528.9 185.9h.4M527.3 276.4h.4M641 33.5h.4M475.4 274.6h.4M555.8 81.6h.4M557.2 13.9h.4M623.6 63.5h.4M771.1 213.8h.4M534.2 53.8h.4M699.8 250h.4M684.2 25.6h.4M763.6 118.3h.4M414.3 16.4h.4M602.7 189.5h.4M577.3 15.8h.4M415.2 256h.4M778.4 171.4h.4M709.2 77h.4M500.7 113.8h.4" stroke="#ffeca4" stroke-width="2.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(655 142) rotate(-32)">
+<ellipse cx="0" cy="0" rx="223" ry="106" fill="none" stroke="#ffeca4" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="246" ry="119" fill="none" stroke="#ffeca4" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="269" ry="132" fill="none" stroke="#ffeca4" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+</g><g class="flare">
+<g transform="translate(493 76) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(737 171) scale(0.9)">
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(529 219) scale(0.6)">
+<ellipse cx="0" cy="0" rx="7.5" ry="7.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(702 47) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g><g opacity=".93">
+<ellipse cx="620" cy="232" rx="161" ry="28" fill="url(#lumen)" opacity=".54"/><ellipse cx="620" cy="232" rx="134" ry="23" fill="none" stroke="#ffeca4" stroke-width="1.2" stroke-opacity="0.34" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#edac38" stroke-width="2" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="94" ry="14" fill="none" stroke="#ffeca4" stroke-width="1" stroke-opacity="0.55" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#f5fbff" stroke-width="2.4" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round" class="sweep" stroke-dasharray="60 180 15 225"/><ellipse cx="620" cy="231" rx="84" ry="11" fill="url(#star)" opacity=".77"/>
+</g><path fill="url(#beam)" d="M500 102L558 233Q620 245 682 233L741 102Z" opacity=".45"/><rect x="74" y="7" width="182" height="2" fill="url(#stripe)" /><g transform="translate(620 128)">
+<g class="hover">
+<g transform="translate(0 0)">
+<g transform="translate(0 7)">
+<path fill="url(#depth)" d="M-92 30L-8 -5Q0 -8 8 -5L92 30Q104 35 92 41L8 75Q0 78 -8 75L-92 41Q-103 35 -92 30Z" stroke="#ad562a" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#glass)" d="M-92 30L-8 -5Q0 -8 8 -5L92 30Q104 35 92 41L8 75Q0 78 -8 75L-92 41Q-103 35 -92 30Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-71 26L18 67M44 11L-51 53M-37 9L55 52M77 26L-12 72" stroke="#ffeca4" stroke-width="2" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="35" rx="34" ry="12" fill="none" stroke="#ffeca4" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="0" cy="35" rx="42" ry="19" fill="url(#star)" />
+</g><g transform="translate(5 2)">
+<path fill="url(#depth)" d="M0 38C-6 38 -48 -7 -48 -36A48 48 0 0 1 48 -36C48 -7 6 38 0 38Z" stroke="#ad562a" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#body)" d="M0 38C-6 38 -48 -7 -48 -36A48 48 0 0 1 48 -36C48 -7 6 38 0 38Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="-36" r="24" fill="url(#deep)" stroke="#ffeca4" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="#f5fbff" d="M-14 -41L0 -47L14 -41L0 -34ZM-9 -35V-28Q0 -22 9 -28V-35L0 -31Z" /><g transform="translate(-38 -63) scale(1.1)">
+<ellipse cx="0" cy="0" rx="15" ry="15" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g>
+</g>
+</g>
+<rect x="6" y="7" width="788" height="282" fill="none" rx="28" stroke="url(#border)" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(67 67)">
+<path fill="none" d="M-5 7L8 -6M-5 -6H8V7" stroke="#ffeca4" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+</g><text font-family="Consolas,monospace" x="91" y="75" fill="#ffeca4" font-size="22" font-weight="700" letter-spacing="1.8">PUBLIC</text><path fill="none" d="M210 57V76" stroke="#ffeca4" stroke-width="1" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" /><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="228" y="75" fill="#ffeca4" font-size="22" font-weight="500" letter-spacing="0">查看源码</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="52" y="155" fill="#f5fbff" font-size="49" font-weight="700" letter-spacing="-1">济南大学校园通</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="54" y="219" fill="#d3dcee" font-size="28" font-weight="400" letter-spacing="0">看地图、查校历，顺便认认猫</text>
+</svg>

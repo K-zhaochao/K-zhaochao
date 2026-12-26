@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title">
+<title id="title">WebPForge · 公开项目 · 拖入一批图片，一键转 WebP</title>
+<defs>
+<linearGradient id="sky" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#080d21"/>
+  <stop offset="33.3%" stop-color="#101632"/>
+  <stop offset="66.7%" stop-color="#121630"/>
+  <stop offset="100%" stop-color="#5d2449"/>
+</linearGradient>
+<radialGradient id="bg">
+  <stop offset="0%" stop-color="#fb7659" stop-opacity=".49"/>
+  <stop offset="50%" stop-color="#b93960" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#5d2449" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="lumen">
+  <stop offset="0%" stop-color="#ffce91" stop-opacity=".86"/>
+  <stop offset="50%" stop-color="#fb7659" stop-opacity=".48"/>
+  <stop offset="100%" stop-color="#fb7659" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="star">
+  <stop offset="0%" stop-color="#effdff"/>
+  <stop offset="50%" stop-color="#ffce91" stop-opacity=".44"/>
+  <stop offset="100%" stop-color="#fb7659" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="body" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity=".93"/>
+  <stop offset="9%" stop-color="#ffce91" stop-opacity=".97"/>
+  <stop offset="43%" stop-color="#fb7659" stop-opacity=".82"/>
+  <stop offset="80%" stop-color="#b93960" stop-opacity=".98"/>
+  <stop offset="100%" stop-color="#ffce91" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="deep" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#b93960"/>
+  <stop offset="50%" stop-color="#5d2449"/>
+  <stop offset="100%" stop-color="#0e1028"/>
+</linearGradient>
+<linearGradient id="depth">
+  <stop offset="0%" stop-color="#b93960"/>
+  <stop offset="33.3%" stop-color="#5d2449"/>
+  <stop offset="66.7%" stop-color="#b93960"/>
+  <stop offset="100%" stop-color="#fb7659"/>
+</linearGradient>
+<linearGradient id="edge" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="25%" stop-color="#ffce91"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity=".48"/>
+  <stop offset="75%" stop-color="#fb7659"/>
+  <stop offset="100%" stop-color="#ffce91"/>
+</linearGradient>
+<linearGradient id="pearl" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="50%" stop-color="#eff6ff"/>
+  <stop offset="100%" stop-color="#ffce91"/>
+</linearGradient>
+<linearGradient id="glass" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffce91" stop-opacity=".81"/>
+  <stop offset="33.3%" stop-color="#fb7659" stop-opacity=".52"/>
+  <stop offset="66.7%" stop-color="#5d2449" stop-opacity=".76"/>
+  <stop offset="100%" stop-color="#5d2449" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="beam" x2="0%" y2="100%">
+  <stop offset="0%" stop-color="#ffce91" stop-opacity="0"/>
+  <stop offset="33.3%" stop-color="#ffce91" stop-opacity=".16"/>
+  <stop offset="66.7%" stop-color="#fb7659" stop-opacity=".08"/>
+  <stop offset="100%" stop-color="#ffce91" stop-opacity=".32"/>
+</linearGradient>
+<linearGradient id="border" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffce91" stop-opacity=".72"/>
+  <stop offset="33.3%" stop-color="#fb7659" stop-opacity=".30"/>
+  <stop offset="66.7%" stop-color="#475477" stop-opacity=".52"/>
+  <stop offset="100%" stop-color="#ffce91" stop-opacity=".63"/>
+</linearGradient>
+<linearGradient id="stripe">
+  <stop offset="0%" stop-color="#ffce91" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#ffce91"/>
+  <stop offset="100%" stop-color="#ffce91" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="frame"><rect x="6" y="7" width="788" height="282" rx="28"/></clipPath></defs>
+<style>@keyframes hover{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}
+@keyframes flare{0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes sweep{to{stroke-dashoffset:-480}}
+@keyframes dot{0%,65%,100%{opacity:.45;transform:translateY(0)}28%{opacity:1;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){
+.hover{animation:hover 5.5s ease-in-out infinite;animation-delay:-2.61s}
+.flare{animation:flare 3.6s ease-in-out infinite;animation-delay:-1.5s}
+.sweep{animation:sweep 9s linear infinite}
+.dot{animation:dot 2.6s ease-in-out infinite}
+}</style>
+<g clip-path="url(#frame)">
+<rect x="6" y="7" width="788" height="282" fill="url(#sky)" rx="28"/><ellipse cx="629" cy="104" rx="314" ry="258" fill="url(#bg)" opacity="1"/><ellipse cx="615" cy="142" rx="145" ry="138" fill="url(#lumen)" opacity="0.55"/><path fill="none" d="M436.6 234.2h.4M659 209.3h.4M713 172.7h.4M581 103.3h.4M557.7 97.5h.4M532.7 266h.4M742.2 190h.4M536.2 224.9h.4M701.3 270.6h.4M513 174.7h.4M667.4 198.6h.4M466.7 38.8h.4M752.4 149.6h.4M528.7 218.3h.4M744.3 18h.4M717.7 65.8h.4M731.4 224.9h.4M783.4 180.6h.4M678.2 72h.4M613.5 109.3h.4M527.1 109.5h.4M529 112.2h.4M700.7 161.6h.4" stroke="#f5fbff" stroke-width="1.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M626.5 236.7h.4M752.5 181.2h.4M786.2 134h.4M599.4 221.8h.4M699.2 264.9h.4M415.2 53h.4M466.5 54h.4M492.2 10h.4M483.3 270.3h.4M534.2 150.3h.4M687.2 39.3h.4M733.4 60.5h.4M641.1 138.3h.4M538.5 63.7h.4M613.8 100.2h.4M411.3 50.5h.4M696.3 243.8h.4M781.5 254.3h.4M736.3 187.6h.4M774.2 220.5h.4" stroke="#ffce91" stroke-width="2.2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M633.6 17.8h.4M652.3 31.2h.4M498.5 181.9h.4M653.5 136.9h.4M433.4 253.8h.4M627.8 228h.4M497.6 41.5h.4M523.4 114.5h.4M423.5 54.8h.4M558.6 235.2h.4M455.7 264.8h.4M499.6 167.3h.4M743.5 175.1h.4M709.5 168.2h.4M686.4 30.8h.4M535.6 216.1h.4M730.9 115.7h.4M496.9 137.5h.4M405.2 250h.4M654.3 149.6h.4" stroke="#ffce91" stroke-width="2.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(655 142) rotate(-32)">
+<ellipse cx="0" cy="0" rx="223" ry="106" fill="none" stroke="#ffce91" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="246" ry="119" fill="none" stroke="#ffce91" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="269" ry="132" fill="none" stroke="#ffce91" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+</g><g class="flare">
+<g transform="translate(493 76) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(737 171) scale(0.9)">
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(529 219) scale(0.6)">
+<ellipse cx="0" cy="0" rx="7.5" ry="7.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(702 47) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g><g opacity=".93">
+<ellipse cx="620" cy="232" rx="161" ry="28" fill="url(#lumen)" opacity=".54"/><ellipse cx="620" cy="232" rx="134" ry="23" fill="none" stroke="#ffce91" stroke-width="1.2" stroke-opacity="0.34" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#fb7659" stroke-width="2" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="94" ry="14" fill="none" stroke="#ffce91" stroke-width="1" stroke-opacity="0.55" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#f5fbff" stroke-width="2.4" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round" class="sweep" stroke-dasharray="60 180 15 225"/><ellipse cx="620" cy="231" rx="84" ry="11" fill="url(#star)" opacity=".77"/>
+</g><path fill="url(#beam)" d="M500 102L558 233Q620 245 682 233L741 102Z" opacity=".45"/><rect x="74" y="7" width="182" height="2" fill="url(#stripe)" /><g transform="translate(620 128)">
+<g class="hover">
+<g transform="translate(11 -14) rotate(12)">
+<g transform="translate(4 5)">
+<path fill="url(#depth)" d="M-58 -53H58Q71 -53 71 -40V40Q71 53 58 53H-58Q-71 53 -71 40V-40Q-71 -53 -58 -53Z" stroke="#b93960" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#glass)" d="M-58 -53H58Q71 -53 71 -40V40Q71 53 58 53H-58Q-71 53 -71 40V-40Q-71 -53 -58 -53Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/>
+</g><g transform="translate(-11 8) rotate(-9)">
+<g transform="translate(5 6)">
+<path fill="url(#depth)" d="M-58 -53H58Q71 -53 71 -40V40Q71 53 58 53H-58Q-71 53 -71 40V-40Q-71 -53 -58 -53Z" stroke="#b93960" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#body)" d="M-58 -53H58Q71 -53 71 -40V40Q71 53 58 53H-58Q-71 53 -71 40V-40Q-71 -53 -58 -53Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/><rect x="-61.5" y="-43.5" width="123" height="87" fill="url(#deep)" rx="7" stroke="#ffce91" stroke-width="1" stroke-opacity="0.6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="29" cy="-18" rx="42" ry="36" fill="url(#lumen)" opacity="1"/><circle cx="29" cy="-18" r="12" fill="url(#pearl)" /><path fill="url(#body)" d="M-61 27L-22 -19L5 14L24 -1L61 32V39Q61 44 54 44H-55Q-61 44 -61 38Z" /><path fill="#5d2449" d="M-61 35L-33 21L-11 33L19 12L61 37Q61 44 56 44H-55Q-61 44 -61 39Z" opacity=".72"/>
+</g><g transform="translate(70 -32) scale(1.8)">
+<ellipse cx="0" cy="0" rx="24" ry="24" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(84 -50) scale(0.8)">
+<ellipse cx="0" cy="0" rx="10.5" ry="10.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g>
+</g>
+</g>
+<rect x="6" y="7" width="788" height="282" fill="none" rx="28" stroke="url(#border)" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(67 67)">
+<path fill="none" d="M-5 7L8 -6M-5 -6H8V7" stroke="#ffce91" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round" />
+</g><text font-family="Consolas,monospace" x="91" y="75" fill="#ffce91" font-size="22" font-weight="700" letter-spacing="1.8">PUBLIC</text><path fill="none" d="M210 57V76" stroke="#ffce91" stroke-width="1" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" /><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="228" y="75" fill="#ffce91" font-size="22" font-weight="500" letter-spacing="0">查看源码</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="52" y="155" fill="#f5fbff" font-size="49" font-weight="700" letter-spacing="-1">WebPForge</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="54" y="219" fill="#d3dcee" font-size="28" font-weight="400" letter-spacing="0">拖入一批图片，一键转 WebP</text>
+</svg>

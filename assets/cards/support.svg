@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title">
+<title id="title">电商智能客服 · 私有研发 · 帮卖家回复日常咨询</title>
+<defs>
+<linearGradient id="sky" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#080d21"/>
+  <stop offset="33.3%" stop-color="#101632"/>
+  <stop offset="66.7%" stop-color="#121630"/>
+  <stop offset="100%" stop-color="#0f2e67"/>
+</linearGradient>
+<radialGradient id="bg">
+  <stop offset="0%" stop-color="#2788fc" stop-opacity=".49"/>
+  <stop offset="50%" stop-color="#194cb4" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#0f2e67" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="lumen">
+  <stop offset="0%" stop-color="#67f3ff" stop-opacity=".86"/>
+  <stop offset="50%" stop-color="#2788fc" stop-opacity=".48"/>
+  <stop offset="100%" stop-color="#2788fc" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="star">
+  <stop offset="0%" stop-color="#effdff"/>
+  <stop offset="50%" stop-color="#67f3ff" stop-opacity=".44"/>
+  <stop offset="100%" stop-color="#2788fc" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="body" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity=".93"/>
+  <stop offset="9%" stop-color="#67f3ff" stop-opacity=".97"/>
+  <stop offset="43%" stop-color="#2788fc" stop-opacity=".82"/>
+  <stop offset="80%" stop-color="#194cb4" stop-opacity=".98"/>
+  <stop offset="100%" stop-color="#67f3ff" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="deep" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#194cb4"/>
+  <stop offset="50%" stop-color="#0f2e67"/>
+  <stop offset="100%" stop-color="#0e1028"/>
+</linearGradient>
+<linearGradient id="depth">
+  <stop offset="0%" stop-color="#194cb4"/>
+  <stop offset="33.3%" stop-color="#0f2e67"/>
+  <stop offset="66.7%" stop-color="#194cb4"/>
+  <stop offset="100%" stop-color="#2788fc"/>
+</linearGradient>
+<linearGradient id="edge" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="25%" stop-color="#67f3ff"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity=".48"/>
+  <stop offset="75%" stop-color="#2788fc"/>
+  <stop offset="100%" stop-color="#67f3ff"/>
+</linearGradient>
+<linearGradient id="pearl" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="50%" stop-color="#eff6ff"/>
+  <stop offset="100%" stop-color="#67f3ff"/>
+</linearGradient>
+<linearGradient id="glass" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#67f3ff" stop-opacity=".81"/>
+  <stop offset="33.3%" stop-color="#2788fc" stop-opacity=".52"/>
+  <stop offset="66.7%" stop-color="#0f2e67" stop-opacity=".76"/>
+  <stop offset="100%" stop-color="#0f2e67" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="beam" x2="0%" y2="100%">
+  <stop offset="0%" stop-color="#67f3ff" stop-opacity="0"/>
+  <stop offset="33.3%" stop-color="#67f3ff" stop-opacity=".16"/>
+  <stop offset="66.7%" stop-color="#2788fc" stop-opacity=".08"/>
+  <stop offset="100%" stop-color="#67f3ff" stop-opacity=".32"/>
+</linearGradient>
+<linearGradient id="border" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#67f3ff" stop-opacity=".72"/>
+  <stop offset="33.3%" stop-color="#2788fc" stop-opacity=".30"/>
+  <stop offset="66.7%" stop-color="#475477" stop-opacity=".52"/>
+  <stop offset="100%" stop-color="#67f3ff" stop-opacity=".63"/>
+</linearGradient>
+<linearGradient id="stripe">
+  <stop offset="0%" stop-color="#67f3ff" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#67f3ff"/>
+  <stop offset="100%" stop-color="#67f3ff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="frame"><rect x="6" y="7" width="788" height="282" rx="28"/></clipPath></defs>
+<style>@keyframes hover{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}
+@keyframes flare{0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes sweep{to{stroke-dashoffset:-480}}
+@keyframes dot{0%,65%,100%{opacity:.45;transform:translateY(0)}28%{opacity:1;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){
+.hover{animation:hover 5.5s ease-in-out infinite;animation-delay:-0.00s}
+.flare{animation:flare 3.6s ease-in-out infinite;animation-delay:-0s}
+.sweep{animation:sweep 9s linear infinite}
+.dot{animation:dot 2.6s ease-in-out infinite}
+}</style>
+<g clip-path="url(#frame)">
+<rect x="6" y="7" width="788" height="282" fill="url(#sky)" rx="28"/><ellipse cx="629" cy="104" rx="314" ry="258" fill="url(#bg)" opacity="1"/><ellipse cx="615" cy="142" rx="145" ry="138" fill="url(#lumen)" opacity="0.55"/><path fill="none" d="M672.8 22.2h.4M746.8 200h.4M605.1 165.8h.4M706.7 211.8h.4M661.3 218.8h.4M599.9 20.2h.4M710.9 197.3h.4M781.1 211.9h.4M498.6 38.6h.4M800.5 182.4h.4M498.9 261.7h.4M650.5 26h.4M712.6 209.8h.4M588.4 264.8h.4M655.1 261.4h.4M750.6 176h.4M662.7 58.7h.4M592.6 269.4h.4M644 270.4h.4M703.7 269.5h.4M517.4 12.2h.4M627.6 148.5h.4" stroke="#f5fbff" stroke-width="1.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M639.2 216.1h.4M448.6 13.5h.4M572.8 246.1h.4M705.1 170.9h.4M750.3 246.1h.4M687 168.8h.4M601.2 98.6h.4M395.2 22.5h.4M729.3 187.5h.4M622.2 208.2h.4M719.9 134h.4M621.2 45.6h.4M547.3 41.7h.4M581.3 8.1h.4M538.9 19.6h.4M584.5 17h.4M582.3 231.7h.4M756.9 53.4h.4M619.5 9.6h.4M735.8 37.5h.4M396.9 30.6h.4M448.9 42.2h.4M724.4 24.1h.4M535.8 86.7h.4" stroke="#67f3ff" stroke-width="2.2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M659.5 192.9h.4M602.6 27.3h.4M630.8 203.2h.4M493.8 134.6h.4M569.2 74.4h.4M799.9 84.9h.4M665.6 208.7h.4M705.5 192.9h.4M517.4 8.5h.4M569.8 100.6h.4M675.6 56.4h.4M765.8 55.3h.4M761.3 229.8h.4M408.2 43.2h.4M623.5 264.3h.4M590 272.2h.4M481 33.8h.4M619.5 229.9h.4M780.9 123.6h.4M734.8 58.7h.4" stroke="#67f3ff" stroke-width="2.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(655 142) rotate(-32)">
+<ellipse cx="0" cy="0" rx="223" ry="106" fill="none" stroke="#67f3ff" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="246" ry="119" fill="none" stroke="#67f3ff" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="269" ry="132" fill="none" stroke="#67f3ff" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+</g><g class="flare">
+<g transform="translate(493 76) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(737 171) scale(0.9)">
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(529 219) scale(0.6)">
+<ellipse cx="0" cy="0" rx="7.5" ry="7.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(702 47) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g><g opacity=".93">
+<ellipse cx="620" cy="232" rx="161" ry="28" fill="url(#lumen)" opacity=".54"/><ellipse cx="620" cy="232" rx="134" ry="23" fill="none" stroke="#67f3ff" stroke-width="1.2" stroke-opacity="0.34" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#2788fc" stroke-width="2" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="94" ry="14" fill="none" stroke="#67f3ff" stroke-width="1" stroke-opacity="0.55" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#f5fbff" stroke-width="2.4" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round" class="sweep" stroke-dasharray="60 180 15 225"/><ellipse cx="620" cy="231" rx="84" ry="11" fill="url(#star)" opacity=".77"/>
+</g><path fill="url(#beam)" d="M500 102L558 233Q620 245 682 233L741 102Z" opacity=".45"/><rect x="74" y="7" width="182" height="2" fill="url(#stripe)" /><g transform="translate(620 128)">
+<g class="hover">
+<g transform="rotate(-7) skewX(-6)">
+<g transform="translate(8 8)">
+<path fill="url(#depth)" d="M-57 -56H57Q78 -56 78 -35V27Q78 51 56 51H-13L-48 75L-44 51H-57Q-78 51 -78 29V-35Q-78 -56 -57 -56Z" stroke="#194cb4" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#body)" d="M-57 -56H57Q78 -56 78 -35V27Q78 51 56 51H-13L-48 75L-44 51H-57Q-78 51 -78 29V-35Q-78 -56 -57 -56Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="url(#deep)" d="M-67 -32Q-67 -46 -52 -46H49Q67 -46 67 -29V24Q67 40 50 40H-51Q-67 40 -67 23Z" stroke="#67f3ff" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="0" cy="3" rx="74" ry="38" fill="url(#lumen)" opacity="0.48"/>
+<g class="dot" style="animation-delay:-0.75s">
+<circle cx="-33" cy="0" r="10" fill="url(#pearl)" />
+</g>
+<g class="dot" style="animation-delay:-0.5s">
+<circle cx="0" cy="0" r="10" fill="url(#pearl)" />
+</g>
+<g class="dot" style="animation-delay:-0.25s">
+<circle cx="33" cy="0" r="10" fill="url(#pearl)" />
+</g>
+<path fill="none" d="M-56 -54H18" stroke="#f5fbff" stroke-width="3" opacity="0.88" stroke-linecap="round" stroke-linejoin="round" />
+</g><g transform="translate(64 -61) scale(2.2)">
+<ellipse cx="0" cy="0" rx="30" ry="30" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(85 -43) scale(0.9)">
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g>
+</g>
+</g>
+<rect x="6" y="7" width="788" height="282" fill="none" rx="28" stroke="url(#border)" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(67 67)">
+<rect x="-10" y="-1" width="20" height="15" fill="none" rx="4" stroke="#67f3ff" stroke-width="2.6" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-6 -1V-6A6 6 0 1 1 6 -6V-1" stroke="#67f3ff" stroke-width="2.6" opacity="1" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="6" r="2" fill="#67f3ff" />
+</g><text font-family="Consolas,monospace" x="91" y="75" fill="#67f3ff" font-size="22" font-weight="700" letter-spacing="1.8">PRIVATE</text><path fill="none" d="M210 57V76" stroke="#67f3ff" stroke-width="1" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" /><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="228" y="75" fill="#67f3ff" font-size="22" font-weight="500" letter-spacing="0">研发中</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="52" y="155" fill="#f5fbff" font-size="49" font-weight="700" letter-spacing="-1">电商智能客服</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="54" y="219" fill="#d3dcee" font-size="28" font-weight="400" letter-spacing="0">帮卖家回复日常咨询</text>
+</svg>
