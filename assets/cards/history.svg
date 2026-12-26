@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296" role="img" aria-labelledby="title">
+<title id="title">互动历史课 · 私有研发 · 走进历史故事，亲自做选择</title>
+<defs>
+<linearGradient id="sky" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#080d21"/>
+  <stop offset="33.3%" stop-color="#101632"/>
+  <stop offset="66.7%" stop-color="#121630"/>
+  <stop offset="100%" stop-color="#571c42"/>
+</linearGradient>
+<radialGradient id="bg">
+  <stop offset="0%" stop-color="#fd786c" stop-opacity=".49"/>
+  <stop offset="50%" stop-color="#cb3765" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#571c42" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="lumen">
+  <stop offset="0%" stop-color="#ffbea6" stop-opacity=".86"/>
+  <stop offset="50%" stop-color="#fd786c" stop-opacity=".48"/>
+  <stop offset="100%" stop-color="#fd786c" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="star">
+  <stop offset="0%" stop-color="#effdff"/>
+  <stop offset="50%" stop-color="#ffbea6" stop-opacity=".44"/>
+  <stop offset="100%" stop-color="#fd786c" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="body" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity=".93"/>
+  <stop offset="9%" stop-color="#ffbea6" stop-opacity=".97"/>
+  <stop offset="43%" stop-color="#fd786c" stop-opacity=".82"/>
+  <stop offset="80%" stop-color="#cb3765" stop-opacity=".98"/>
+  <stop offset="100%" stop-color="#ffbea6" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="deep" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#cb3765"/>
+  <stop offset="50%" stop-color="#571c42"/>
+  <stop offset="100%" stop-color="#0e1028"/>
+</linearGradient>
+<linearGradient id="depth">
+  <stop offset="0%" stop-color="#cb3765"/>
+  <stop offset="33.3%" stop-color="#571c42"/>
+  <stop offset="66.7%" stop-color="#cb3765"/>
+  <stop offset="100%" stop-color="#fd786c"/>
+</linearGradient>
+<linearGradient id="edge" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="25%" stop-color="#ffbea6"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity=".48"/>
+  <stop offset="75%" stop-color="#fd786c"/>
+  <stop offset="100%" stop-color="#ffbea6"/>
+</linearGradient>
+<linearGradient id="pearl" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffffff"/>
+  <stop offset="50%" stop-color="#eff6ff"/>
+  <stop offset="100%" stop-color="#ffbea6"/>
+</linearGradient>
+<linearGradient id="glass" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffbea6" stop-opacity=".81"/>
+  <stop offset="33.3%" stop-color="#fd786c" stop-opacity=".52"/>
+  <stop offset="66.7%" stop-color="#571c42" stop-opacity=".76"/>
+  <stop offset="100%" stop-color="#571c42" stop-opacity=".88"/>
+</linearGradient>
+<linearGradient id="beam" x2="0%" y2="100%">
+  <stop offset="0%" stop-color="#ffbea6" stop-opacity="0"/>
+  <stop offset="33.3%" stop-color="#ffbea6" stop-opacity=".16"/>
+  <stop offset="66.7%" stop-color="#fd786c" stop-opacity=".08"/>
+  <stop offset="100%" stop-color="#ffbea6" stop-opacity=".32"/>
+</linearGradient>
+<linearGradient id="border" x2="100%" y2="90%">
+  <stop offset="0%" stop-color="#ffbea6" stop-opacity=".72"/>
+  <stop offset="33.3%" stop-color="#fd786c" stop-opacity=".30"/>
+  <stop offset="66.7%" stop-color="#475477" stop-opacity=".52"/>
+  <stop offset="100%" stop-color="#ffbea6" stop-opacity=".63"/>
+</linearGradient>
+<linearGradient id="stripe">
+  <stop offset="0%" stop-color="#ffbea6" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#ffbea6"/>
+  <stop offset="100%" stop-color="#ffbea6" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="frame"><rect x="6" y="7" width="788" height="282" rx="28"/></clipPath></defs>
+<style>@keyframes hover{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}
+@keyframes flare{0%,100%{opacity:.48}50%{opacity:1}}
+@keyframes sweep{to{stroke-dashoffset:-480}}
+@keyframes dot{0%,65%,100%{opacity:.45;transform:translateY(0)}28%{opacity:1;transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){
+.hover{animation:hover 5.5s ease-in-out infinite;animation-delay:-10.44s}
+.flare{animation:flare 3.6s ease-in-out infinite;animation-delay:-6s}
+.sweep{animation:sweep 9s linear infinite}
+.dot{animation:dot 2.6s ease-in-out infinite}
+}</style>
+<g clip-path="url(#frame)">
+<rect x="6" y="7" width="788" height="282" fill="url(#sky)" rx="28"/><ellipse cx="629" cy="104" rx="314" ry="258" fill="url(#bg)" opacity="1"/><ellipse cx="615" cy="142" rx="145" ry="138" fill="url(#lumen)" opacity="0.55"/><path fill="none" d="M563.7 60.3h.4M395.7 237.3h.4M618.6 193.5h.4M621.6 47.9h.4M564.9 137.4h.4M750.9 159.4h.4M672.3 220.6h.4M544.9 63.1h.4M756.1 138.4h.4M719.3 148.1h.4M676.8 83.2h.4M581.2 255.3h.4M421.5 252.7h.4M687.3 8.6h.4M542.4 115.4h.4M724.5 111.9h.4M676.3 169.1h.4M594.2 166.7h.4M528.2 228.6h.4M745.1 24.9h.4" stroke="#f5fbff" stroke-width="1.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M588.3 28.4h.4M679.3 149h.4M681.7 7h.4M663.7 13.8h.4M484.7 247.8h.4M783.3 242.4h.4M581.4 248.7h.4M688.1 246.7h.4M658.9 206h.4M688.8 32h.4M771.7 217.5h.4M529.5 224.2h.4M577.5 177.1h.4M596.8 102h.4M691.8 89.4h.4M758.6 73.4h.4M525.2 80.7h.4M772.2 137.9h.4M653.2 82h.4" stroke="#ffbea6" stroke-width="2.2" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="none" d="M408.4 62.4h.4M509.3 84h.4M716.7 55h.4M512.6 53.9h.4M632.1 23.1h.4M572.6 119.1h.4M394.7 63.4h.4M503.4 50.2h.4M773 234.7h.4M792.9 99.7h.4M773.7 269.7h.4M685.6 177.5h.4M744.2 78.6h.4M506.9 101.2h.4M419.6 231.4h.4M726.9 196.9h.4M644.7 91.4h.4M547.1 130.5h.4M621.2 166h.4M692.4 227.9h.4M758 82.9h.4" stroke="#ffbea6" stroke-width="2.7" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(655 142) rotate(-32)">
+<ellipse cx="0" cy="0" rx="223" ry="106" fill="none" stroke="#ffbea6" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="246" ry="119" fill="none" stroke="#ffbea6" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="0" cy="0" rx="269" ry="132" fill="none" stroke="#ffbea6" stroke-width="0.95" stroke-opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+</g><g class="flare">
+<g transform="translate(493 76) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(737 171) scale(0.9)">
+<ellipse cx="0" cy="0" rx="12" ry="12" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(529 219) scale(0.6)">
+<ellipse cx="0" cy="0" rx="7.5" ry="7.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(702 47) scale(0.7)">
+<ellipse cx="0" cy="0" rx="9" ry="9" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g><g opacity=".93">
+<ellipse cx="620" cy="232" rx="161" ry="28" fill="url(#lumen)" opacity=".54"/><ellipse cx="620" cy="232" rx="134" ry="23" fill="none" stroke="#ffbea6" stroke-width="1.2" stroke-opacity="0.34" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#fd786c" stroke-width="2" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="94" ry="14" fill="none" stroke="#ffbea6" stroke-width="1" stroke-opacity="0.55" stroke-linejoin="round" stroke-linecap="round" /><ellipse cx="620" cy="232" rx="117" ry="19" fill="none" stroke="#f5fbff" stroke-width="2.4" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round" class="sweep" stroke-dasharray="60 180 15 225"/><ellipse cx="620" cy="231" rx="84" ry="11" fill="url(#star)" opacity=".77"/>
+</g><path fill="url(#beam)" d="M500 102L558 233Q620 245 682 233L741 102Z" opacity=".45"/><rect x="74" y="7" width="182" height="2" fill="url(#stripe)" /><g transform="translate(620 128)">
+<g class="hover">
+<g transform="rotate(9) skewX(5)">
+<g transform="translate(3 5)">
+<path fill="url(#depth)" d="M-66 -52Q0 -43 66 -52V52Q0 43 -66 52Z" stroke="#cb3765" stroke-width="2" stroke-opacity="0.82" stroke-linejoin="round" stroke-linecap="round"/>
+</g><path fill="url(#deep)" d="M-66 -52Q0 -43 66 -52V52Q0 43 -66 52Z" stroke="url(#edge)" stroke-width="2" stroke-opacity="0.97" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="19" cy="-8" rx="72" ry="60" fill="url(#lumen)" opacity="1"/><circle cx="25" cy="-19" r="15" fill="url(#pearl)" /><path fill="url(#body)" d="M-65 17L-37 -9L-26 3L-7 -23L19 10L33 -3L66 22V43Q0 36 -65 43Z" stroke="none" stroke-width="1.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="#571c42" d="M-65 22L-42 10L-15 24L13 9L25 17L36 12L66 21L66 40Q0 32 -65 40Z" stroke="none" stroke-width="1.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-20 31L10 21L1 30L22 27" stroke="#ffbea6" stroke-width="2" opacity="1" stroke-linecap="round" stroke-linejoin="round" /><path fill="none" d="M-43 -32V-22M-34 -32V-17" stroke="#f5fbff" stroke-width="3.5" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(-68 0) rotate(0)">
+<rect x="-5" y="-75" width="10" height="150" fill="url(#pearl)" rx="4"/><rect x="-12" y="-62" width="24" height="124" fill="url(#body)" rx="9" stroke="url(#pearl)" stroke-width="1.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-6 -54V54" stroke="#f5fbff" stroke-width="2.6" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" /><path fill="none" d="M-9 -48H9M-9 48H9" stroke="#571c42" stroke-width="3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+</g><g transform="translate(68 0) rotate(0)">
+<rect x="-5" y="-75" width="10" height="150" fill="url(#pearl)" rx="4"/><rect x="-12" y="-62" width="24" height="124" fill="url(#body)" rx="9" stroke="url(#pearl)" stroke-width="1.7" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-6 -54V54" stroke="#f5fbff" stroke-width="2.6" opacity="0.65" stroke-linecap="round" stroke-linejoin="round" /><path fill="none" d="M-9 -48H9M-9 48H9" stroke="#571c42" stroke-width="3" opacity="0.75" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g><g transform="translate(62 -51) scale(1.6)">
+<ellipse cx="0" cy="0" rx="21" ry="21" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g><g transform="translate(-67 28) scale(1)">
+<ellipse cx="0" cy="0" rx="13.5" ry="13.5" fill="url(#star)" opacity="0.75"/><path fill="#f5fbff" d="M0 -9Q0 -1 7 0Q0 1 0 9Q0 1 -7 0Q0 -1 0 -9" />
+</g>
+</g>
+</g>
+</g>
+<rect x="6" y="7" width="788" height="282" fill="none" rx="28" stroke="url(#border)" stroke-width="2" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(67 67)">
+<rect x="-10" y="-1" width="20" height="15" fill="none" rx="4" stroke="#ffbea6" stroke-width="2.6" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"/><path fill="none" d="M-6 -1V-6A6 6 0 1 1 6 -6V-1" stroke="#ffbea6" stroke-width="2.6" opacity="1" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="6" r="2" fill="#ffbea6" />
+</g><text font-family="Consolas,monospace" x="91" y="75" fill="#ffbea6" font-size="22" font-weight="700" letter-spacing="1.8">PRIVATE</text><path fill="none" d="M210 57V76" stroke="#ffbea6" stroke-width="1" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" /><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="228" y="75" fill="#ffbea6" font-size="22" font-weight="500" letter-spacing="0">研发中</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="52" y="155" fill="#f5fbff" font-size="49" font-weight="700" letter-spacing="-1">互动历史课</text><text font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" x="54" y="219" fill="#d3dcee" font-size="28" font-weight="400" letter-spacing="0">走进历史故事，亲自做选择</text>
+</svg>
